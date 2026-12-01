@@ -23,7 +23,7 @@ O sistema está implantado e operacional em instância AWS EC2 para avaliação 
 - **Endereço de Acesso:** `http://107.21.4.224` (ou `https://107.21.4.224`)
 - **Healthcheck:** `http://107.21.4.224/healthz`
 - **Credenciais de Demonstração (Administrador):**
-  - **E-mail:** `teste@academico.ufs.br` *(ou usuário configurado na instância)*
+  - **E-mail:** `teste@exemplo.edu.br`
   - **Senha:** `teste123`
 
 > 💡 **Dica de teste:** após o login, é possível cadastrar novos **Locais de Cultivo**, adicionar espécimes botânicos, enviar fotografias, registrar regas/adubações e gerar etiquetas QR Code diretamente pela interface web.
