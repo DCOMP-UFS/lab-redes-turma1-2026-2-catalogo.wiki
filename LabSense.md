@@ -1,7 +1,7 @@
 # 📘 Manual Executivo: LabSense
 
-> **Empresa Fornecedora:** Pedro Guilherme  
-> **Categoria do Serviço:** Monitoramento e Disponibilidade  
+> **Empresa Fornecedora:** Pedro Guilherme Andrade Oliveira  
+> **Categoria do Serviço:** Monitoramento e Segurança  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe
 
 ---
@@ -21,8 +21,8 @@ O **LabSense** é uma solução instalada diretamente na rede da sua empresa par
 
 Diferente de sistemas que dependem de mensalidades em nuvem, o **LabSense** é implantado **dentro da sua empresa**, garantindo velocidade máxima na rede interna:
 
-1. **Aquisição dos Equipamentos:** Sua empresa providencia o computador/servidor local e os itens básicos listados na tabela abaixo.
-2. **Instalação Chave na Mão:** A equipe técnica de **Pedro Guilherme** realiza toda a instalação do sistema, configuração de segurança, montagem dos painéis e integração com os equipamentos da sua rede.
+1. **Aquisição dos Equipamentos:** Sua empresa providencia o servidor local e os itens de infraestrutura listados na tabela abaixo.
+2. **Instalação Chave na Mão:** A equipe técnica de **Pedro Guilherme Andrade Oliveira** realiza toda a instalação do sistema, configuração de segurança, montagem dos painéis e integração com os equipamentos da sua rede.
 3. **Acesso Interno Simplificado:** Após a instalação, o gestor acessa os painéis pelo navegador de qualquer computador conectado à rede da empresa (ou via acesso remoto seguro).
 
 ---
@@ -33,13 +33,13 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 | Equipamento | Especificação Mínima (Para Cotação) | Obrigatório? | Para que serve na solução? |
 | :--- | :--- | :---: | :--- |
-| **Servidor Local / Mini PC Dedicado** | Processador Quad-Core (i5 ou equivalente), 8GB RAM, 240GB SSD, 1 ou 2 portas de rede Gigabit | Sim | **Equipamento principal** onde o sistema será instalado e onde os dados ficarão armazenados. |
-| **Roteador / Gateway Principal** | Roteador corporativo com suporte a gerenciamento | Sim | Ponto de entrada da rede que organiza o acesso com segurança e conecta os ambientes ao servidor local. |
-| **Switch de Rede** | Switch Gigabit de 16 ou 24 portas (gerenciável) | Opcional | Distribui a rede nos setores e interliga os pontos de monitoramento com estabilidade. |
+| **Servidor Local Dedicado (Porte Intermediário)** | Processador de porte intermediário (Intel i7/Xeon ou equivalente), 16GB RAM, 512GB SSD, 2 portas de rede Gigabit | Sim | **Equipamento principal** onde o sistema será instalado e onde os dados e históricos de medições ficarão armazenados com alto desempenho. |
+| **Roteador / Gateway Corporativo** | Roteador corporativo compatível com gerenciamento e isolamento de setores | Sim | Ponto de entrada da rede que organiza o acesso com segurança e separa os equipamentos monitorados dos demais computadores. |
+| **Switch de Rede Gerenciável** | Switch Gigabit de 24 portas (gerenciável) | Sim | Distribui a rede nos setores e conecta o servidor local e os pontos de monitoramento com estabilidade. |
 | **Sensores de Ambiente** | Módulos de medição compatíveis com rede local (temperatura, umidade ou energia) | Opcional | Coletam as medições físicas das salas e enviam as leituras continuamente para os painéis. |
-| **Nobreak** | Nobreak de 600VA a 1200VA | Recomendado | Protege o servidor local contra quedas de energia e evita perda de dados ou desligamentos bruscos. |
+| **Nobreak** | Nobreak senoidal de 1200VA a 3000VA | Recomendado | Protege o servidor local e os equipamentos de rede contra quedas de energia, evitando perda de dados ou desligamentos bruscos. |
 
-> **Resumo para o Setor de Compras:** Caso a empresa já possua rede cabeada e roteador funcionando, o único investimento em hardware será a compra de 1 computador/servidor dedicado de porte básico e 1 nobreak.
+> **Resumo para o Setor de Compras:** O investimento contempla um servidor local dedicado de porte intermediário, nobreak de proteção e, conforme a estrutura atual do prédio, switches gerenciáveis e roteador corporativo compatíveis com a segmentação segura da rede.
 
 ---
 
@@ -62,6 +62,6 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 
 ## 5. Suporte e Implantação
 
-* **Empresa Responsável:** Pedro Guilherme
-* **Consultor Técnico:** Pedro Guilherme
+* **Empresa Responsável:** Pedro Guilherme Andrade Oliveira
+* **Consultor Técnico:** Pedro Guilherme Andrade Oliveira
 * **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na empresa
