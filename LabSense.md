@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://INSERIR-IP-DA-AWS:8080`
+* **Link de Acesso (Nuvem):** `http://54.227.243.158:8080`
 * **Usuário:** `gestor@labsense.com`
 * **Senha:** `LabSense2026`
 
