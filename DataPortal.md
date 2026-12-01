@@ -24,7 +24,7 @@ Em vez de deixar arquivos espalhados em computadores individuais, pendrives ou p
 Diferente de plataformas em nuvem com cobrança por usuário ou limites de armazenamento, o **DataPortal** roda **dentro da estrutura física da sua empresa**, sob medida para a sua equipe:
 
 1. **Aquisição dos Equipamentos:** Sua empresa providencia o servidor dedicado local e os itens de rede dimensionados na lista abaixo.
-2. **Instalação Chave na Mão:** A equipe da **Diogo Jandiroba** realiza toda a configuração do sistema, ajustes de segurança, criação das áreas por departamento e integração com a rede interna.
+2. **Instalação Chave na Mão:** A equipe realiza toda a configuração do sistema, ajustes de segurança, criação das áreas por departamento e integração com a rede interna.
 3. **Uso Imediato pelo Navegador:** Após a entrega técnica, administradores publicam bases em poucos cliques e os colaboradores acessam os dados diretamente pelo navegador de trabalho.
 
 ---
