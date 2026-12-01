@@ -20,8 +20,8 @@ A arquitetura combina:
 
 O sistema está implantado e operacional em instância AWS EC2 para avaliação imediata:
 
-- **Endereço de Acesso:** `http://107.21.4.224` (ou `https://107.21.4.224`)
-- **Healthcheck:** `http://107.21.4.224/healthz`
+- **Endereço de Acesso:** `http://18.210.79.2` (ou `https://18.210.79.2`)
+- **Healthcheck:** `http://18.210.79.2/healthz`
 - **Credenciais de Demonstração (Administrador):**
   - **E-mail:** `teste@exemplo.edu.br`
   - **Senha:** `teste123`
