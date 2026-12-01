@@ -33,7 +33,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **One** | *(João Victor Carvalho Simões)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./One) |
+| **Sem Nome A** | *(João Victor Carvalho Simões)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./One) |
 | **HealthCode Lab** | *(Irlan Felipe Alves dos Santos)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./HealthCode-Lab) |
 | **InfraMIdia** | *(Lucas Feitosa Lima Sátiro)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./InfraMIdia) |
 | **Solist** | *(Beatriz Oliveira Eduão)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Solist) |
@@ -47,7 +47,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **A Definir** | *(Antonio Francisco dos Santos Reis)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Airflow) |
+| **Sem Nome B** | *(Antonio Francisco dos Santos Reis)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Airflow) |
 | **ProcessLab Analytics** | *(Cézar Augusto Nascimento Dias)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./ProcessLab-Analytics) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
@@ -60,7 +60,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
 | **DataPortal** | *(Diogo Santos Pires Jandiroba)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./DataPortal) |
-| **Imgproxy** | *(Vinicius Leite Xavier)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Imgproxy) |
+| **Sem Nome C** | *(Vinicius Leite Xavier)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Imgproxy) |
 | **NeuroView** | *(Beatriz Baroni Sousa)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NeuroView) |
 | **VisioMapa** | *(João Pedro Mello Lima)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./VisioMapa) |
 
@@ -88,7 +88,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **comp wiki** | *(João Pedro Andrade Sá Gonzaga)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./comp-wiki) |
+| **Sem Nome D** | *(João Pedro Andrade Sá Gonzaga)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./comp-wiki) |
 | **DocShare** | *(Miguel Pereira Corado Carvalho)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./DocShare) |
 | **LabNote Cloud** | *(Théo Enderson Conceição de Jesus)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LabNote-Cloud) |
 | **PlantAdmin** | *(Maria Eduarda Mascarenhas da Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PlantAdmin) |
@@ -118,7 +118,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **Bagis** | *(Matheus Evangelista Oliveira da Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Bagis) |
 | **Doxa Tech.** | *(Cauet Mendes Franca de Aguiar)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Doxa-Tech) |
 | **FormuLink** | *(Luiz Antônio Santos Biano)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./FormuLink) |
-| **Unico** | *(Thiago Santana Souza)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Pesquisa-Publica) |
+| **Sem Nome** | *(Thiago Santana Souza)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Pesquisa-Publica) |
 | **SafraData** | *(Lucas Dantas Vasconcelos)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SafraData) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
