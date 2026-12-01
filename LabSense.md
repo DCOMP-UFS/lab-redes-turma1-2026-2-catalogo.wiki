@@ -64,4 +64,4 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 
 * **Empresa Responsável:** Pedro Guilherme Andrade Oliveira
 * **Consultor Técnico:** Pedro Guilherme Andrade Oliveira
-* **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na empresa
+* **Prazo de Instalação Local:** 3 a 5 dias úteis após a entrega dos equipamentos na empresa (ou 5 a 7 dias úteis caso envolva adequação física de rede)
