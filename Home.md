@@ -20,7 +20,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
 | **Anifiles** | *(Vinícius de Jesus Carmo)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Anifiles) |
-| **AtlasMed** | *(Gustavo Gomes Tavares)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AtlasMed) |
+| **AtlasMed** | *(Gustavo Gomes Tavares)* | 🟡 Médio *(de R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./AtlasMed) |
 | **Lightning Files** | *(Ian Daniel Alves Nascimento)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Lightning-Files) |
 | **NuvemCore** | *(Arthur Soares Silva Vieira)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NuvemCore) |
 
