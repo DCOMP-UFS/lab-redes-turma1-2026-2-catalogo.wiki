@@ -63,7 +63,7 @@ Antes de fechar a aquisição dos equipamentos locais, gestores e administradore
 
 ## 5. Vídeo de Apresentação do Serviço
 
-**[ Assistir ao Vídeo de Demonstração do DataPortal ](https://inserir-link-do-video-aqui.example.com)**
+**[ Assistir ao Vídeo de Demonstração do DataPortal ](https://youtu.be/MmfKtqIAJOQ)**
 
 ---
 
