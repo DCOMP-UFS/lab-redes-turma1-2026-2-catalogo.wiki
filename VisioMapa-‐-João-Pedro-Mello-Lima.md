@@ -1,6 +1,6 @@
 # 📘 Manual Executivo: Visiomapa
 
-> **Responsável Técninco:** João Pedro Mello  
+> **Responsável Técnico:** João Pedro Mello  
 > **Categoria do Serviço:** Portal de Mapas Interativos e Publicação de Dados Geográficos  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe
 
