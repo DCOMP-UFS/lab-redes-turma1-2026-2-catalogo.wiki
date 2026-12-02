@@ -69,6 +69,11 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 * **Usuário:** `joaodasilva`
 * **Senha:** `atlasmed123`
 
+### Manual de acesso (vídeo):
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Lntd0AFqsZg/0.jpg)](https://www.youtube.com/watch?v=Lntd0AFqsZg)
+
+
 ---
 
 
