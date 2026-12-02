@@ -69,6 +69,11 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 * **Usuário:** `joaodasilva`
 * **Senha:** `atlasmed123`
 
+### Roteiro de Avaliação Rápida (3 minutos):
+1. **Painel Principal (Arquivos):** Ao entrar, observe a estrutura organizada de diretórios por exames/dia dos exames/pacientes e o acesso imediato aos exames clínicos armazenados.
+2. **Simulação Prática (Visualizador DICOM):** Clique em um arquivo de exame (`.dcm`) no menu **Arquivos** para visualizar a renderização nativa no navegador, testando ferramentas diagnósticas como ajuste de contraste (*Window/Level*), zoom e navegação entre fatias.
+
+
 ### Manual de acesso (vídeo):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Lntd0AFqsZg/0.jpg)](https://www.youtube.com/watch?v=Lntd0AFqsZg)
