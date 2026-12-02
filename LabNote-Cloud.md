@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele opere com estabilidade e seguranç
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode experimentar o funcionamento do **LabNote Cloud** em nosso ambiente de demonstração hospedado na nuvem:
 
-- **Link de Acesso (Nuvem):** `[https://INSERIR-LINK-FINAL-AQUI]`
+- **Link de Acesso (Nuvem):** https://elabftw-theo.duckdns.org
 - **Usuário:** `demo@labnote.local`
 - **Senha:** `LabNote@2026`
 - **Vídeo Guiado de Uso:** `[Inserir link do vídeo demonstrativo para o usuário]`
