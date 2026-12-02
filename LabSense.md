@@ -47,14 +47,14 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://54.227.243.158:8080`
-* **Usuário:** `gestor@labsense.com`
-* **Senha:** `LabSense2026`
+- **Link de Acesso (Nuvem):** `http://54.227.243.158:8080`
+- **Usuário:** `gestor@labsense.com`
+- **Senha:** `LabSense2026`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
-1. **Painel Principal:** Ao entrar, observe o resumo visual de todos os pontos monitorados e os indicadores instantâneos de funcionamento.
-2. **Simulação Prática:** Clique no menu **Painéis** e abra **LabSense — Monitoramento de Ambientes** para visualizar as leituras em tempo real e os registros de alerta.
-3. **Relatórios Gerenciais:** Acesse o menu **Dispositivos** e selecione **Sensor-Ambiente-CT12** para consultar os gráficos e o histórico recente de medições com data e hora.
+1. **Tela Inicial:** Ao entrar, utilize o menu lateral ou os atalhos centrais para navegar entre os painéis gerenciais, dispositivos conectados e registros de alertas.
+2. **Painel em Tempo Real:** Clique no menu **Painéis** e abra **LabSense — Monitoramento de Ambientes** para visualizar os medidores instantâneos, os gráficos históricos e o status operacional das salas.
+3. **Consulta por Ponto Monitorado:** Acesse o menu **Dispositivos**, selecione **Sensor-Ambiente-CT12** e abra a aba **Última telemetria** para conferir os valores mais recentes registrados com data e hora.
 
 *(Nota: Este ambiente na nuvem utiliza dados fictícios apenas para demonstração e é reiniciado automaticamente a cada 24 horas).*
 
@@ -70,4 +70,4 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 
 Assista ao vídeo explicativo com a apresentação completa da arquitetura, implantação e funcionamento em tempo real do **LabSense**:
 
-* **Vídeo de Apresentação:** [Assistir à demonstração do LabSense](link)
+* **Vídeo de Apresentação:** [Assistir à demonstração do LabSense](https://youtu.be/iAKR8qGYRj4)
