@@ -46,16 +46,18 @@ Para que nossa equipe instale o sistema e ele opere com alta velocidade mesmo co
 
 ## 4. Acesso à Versão de Demonstração na Nuvem (Test Drive)
 
-Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do **NuvemCore** através do nosso ambiente de demonstração hospedado na nuvem:
+Antes de adquirir os equipamentos ou agendar a instalação local, assista à demonstração rápida ou teste todas as funcionalidades do **NuvemCore** no nosso ambiente na nuvem:
 
-* **Link de Acesso (Nuvem):** `https://nuvemcore.3.208.142.236.nip.io`
+> 🎥 **Vídeo de Demonstração (1 minuto):** [Assistir à apresentação do NuvemCore no Google Drive](https://youtu.be/OXT3JnzC7-c)
+
+* **Link de Acesso (Nuvem):** [https://nuvemcore.3.208.142.236.nip.io](https://nuvemcore.3.208.142.236.nip.io)
 * **Link da Agenda Integrada:** [Acessar Agenda Integrada do NuvemCore](https://nuvemcore.3.208.142.236.nip.io/caldav/.web/)
-* **Usuário:** `pesquisador1`
-* **Senha:** `senhapesquisador`
+* **Usuário:** `demouser`
+* **Senha:** `demonstracao`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel Principal e Espaços da Equipe:** Ao entrar, observe no menu esquerdo a diferença entre a pasta **Personal** (rascunhos individuais) e a aba **Spaces** (pastas compartilhadas por setor/projeto com controle de permissões e cota de armazenamento).
-2. **Edição Colaborativa e Histórico de Versões:** Abra o espaço **DocumentosPrincipais**, clique em uma planilha ou documento para editar diretamente no navegador sem instalar nenhum programa, salve a alteração e acesse o menu **Detalhes → Versões** para ver como o sistema permite restaurar estados anteriores a qualquer momento.
+2. **Edição Colaborativa e Histórico de Versões:** Abra o espaço **SpaceDemo**, clique em uma planilha ou documento para editar diretamente no navegador sem instalar nenhum programa, salve a alteração e acesse o menu **Detalhes → Versões** para ver como o sistema permite restaurar estados anteriores a qualquer momento.
 3. **Agenda Integrada e Compartilhamento:** Acesse o link da **Agenda Integrada** com o mesmo login para consultar e criar calendários de equipe e reserva de salas, ou clique em **Compartilhar → Links Públicos** dentro de qualquer pasta/arquivo para testar o envio seguro protegido por senha e data de validade.
 
 *(Nota: Este ambiente na nuvem utiliza dados fictícios apenas para demonstração e é restaurado periodicamente após os testes).*
