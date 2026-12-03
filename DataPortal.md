@@ -48,7 +48,7 @@ Para que o **DataPortal** opere com estabilidade e sem lentidão no atendimento 
 
 Antes de fechar a aquisição dos equipamentos locais, gestores e administradores podem testar os recursos do **DataPortal** na nossa instância demonstrativa em nuvem:
 
-* **Link de Acesso (Nuvem):** `http://184.198.104.215/` *(ambiente temporário para avaliação técnica; o endereço IP pode ser atualizado a cada ciclo de demonstração)*
+* **Link de Acesso (Nuvem):** `http://52.205.20.139/` *(ambiente temporário para avaliação técnica; o endereço IP pode ser atualizado a cada ciclo de demonstração)*
 * **Usuário Administrador:** `dataportal_admin`
 * **Senha:** `DataPortal@2026`
 
