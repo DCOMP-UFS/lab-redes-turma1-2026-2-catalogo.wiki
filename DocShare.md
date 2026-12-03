@@ -49,7 +49,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a implantação definitiva no laboratório, a coordenação pode testar todas as funcionalidades do **DocShare** através do nosso ambiente de demonstração hospedado em nuvem:
 
-- **Link de Acesso (Nuvem):** [http://3.225.62.5](http://3.225.62.5)
+- **Link de Acesso (Nuvem):** [http://3.225.62.5/app](http://3.225.62.5/app)
 - **Coletivo / Organização:** `teste`
 - **Usuário:** `user`
 - **Senha:** `user123`
