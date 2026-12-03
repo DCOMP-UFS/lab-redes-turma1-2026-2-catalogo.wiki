@@ -65,7 +65,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** https://atlasmedlabredes.tail5ef6f4.ts.net
+* **Link de Acesso (Nuvem):** https://atlasmedlabredes.tail5ef6f4.ts.net/login
 * **Usuário:** `joaodasilva`
 * **Senha:** `atlasmed123`
 
