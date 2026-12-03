@@ -36,7 +36,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **Sem Nome A** | *(João Victor Carvalho Simões)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./One) |
 | **HealthCode Lab** | *(Irlan Felipe Alves dos Santos)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./HealthCode-Lab) |
 | **InfraMIdia** | *(Lucas Feitosa Lima Sátiro)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./InfraMIdia) |
-| **Solist** | *(Beatriz Oliveira Eduão)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Solist) |
+| **Solist** | *(Beatriz Oliveira Eduão)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./Solist) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
