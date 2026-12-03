@@ -33,7 +33,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **SumiLink** | *(João Victor Carvalho Simões)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SumiLink) |
+| **SumiLink** | *(João Victor Carvalho Simões)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./SumiLink) |
 | **HealthCode Lab** | *(Irlan Felipe Alves dos Santos)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./HealthCode-Lab) |
 | **InfraMIdia** | *(Lucas Feitosa Lima Sátiro)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./InfraMIdia) |
 | **Solist** | *(Beatriz Oliveira Eduão)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./Solist) |

@@ -61,6 +61,8 @@ estrutura física local:
 | **Switch de Rede** | Switch Gigabit gerenciável, com separação de redes | Opcional | Coloca o servidor numa área isolada da rede, separada dos computadores dos usuários. |
 | **Nome na Internet** | Um endereço como `sumilink.suaempresa.com.br` | Recomendado | Gera o cadeado de segurança no navegador e facilita o acesso de parceiros externos. |
 
+**Orçamento do projeto apresentado (CT-09 e CT-12): R$ 73.956,02.** O total inclui os ativos de rede, servidor, nobreaks, racks, cabeamento e infraestrutura óptica; a compra das estações de trabalho fica fora desse valor. Esse é o orçamento considerado na faixa **🟡 Médio — R$ 50.000 a R$ 200.000** do catálogo. A tabela acima descreve os requisitos para implantar o serviço; reaproveitar equipamentos existentes é um cenário alternativo ao projeto completo orçado.
+
 > **Resumo para o Setor de Compras:** se a empresa já tem rede cabeada, firewall e um servidor com espaço livre, o
 > investimento em hardware é **zero**. Caso contrário, basta **1 servidor de pequeno porte e 1 nobreak**. Não há licença
 > nem mensalidade de software.
