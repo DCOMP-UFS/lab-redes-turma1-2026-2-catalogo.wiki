@@ -46,7 +46,7 @@ O **FormuLink** é uma solução para criar formulários digitais, coletar infor
 
 O ambiente demonstrativo está hospedado na AWS, conforme informado pelo responsável. Antes da publicação, disponibilizar acesso exclusivo de demonstração e revisar a identidade visual conforme o catálogo.
 
-- **Link de Acesso (Nuvem):** http://ec2-18-212-206-173.compute-1.amazonaws.com:3001/
+- **Link de Acesso (Nuvem):** https://formulink777.duckdns.org/
 - **Usuário:** luiz09@academico.ufs.br
 - **Senha:** senha
 
