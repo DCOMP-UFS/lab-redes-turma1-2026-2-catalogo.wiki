@@ -56,7 +56,7 @@ Para que nossa equipe instale o **Solist** e o Laboratório CT-12 opere com as 4
 Antes de adquirir os equipamentos ou agendar a instalação local no Laboratório CT-12, a coordenação do grupo pode testar todas as funcionalidades do **Solist** através do nosso ambiente de demonstração hospedado na nuvem:
 
 - 🎥 **Vídeo de Demonstração (5 minutos):** [Assistir à apresentação do Solist no YouTube](https://www.youtube.com/watch?v=iFnnha_K68s)
-- **Link de Acesso (Nuvem):** [http://ec2-34-203-223-38.compute-1.amazonaws.com](http://ec2-34-203-223-38.compute-1.amazonaws.com)
+- **Link de Acesso (Nuvem):** [http://98.81.167.140/](http://98.81.167.140/)
 - **Acesso:** direto pelo navegador — não há login, cadastro nem senha.
 
 ### Roteiro de Avaliação Rápida (3 minutos):
