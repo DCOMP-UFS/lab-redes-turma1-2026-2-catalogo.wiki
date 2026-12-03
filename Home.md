@@ -92,7 +92,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **DocShare** | *(Miguel Pereira Corado Carvalho)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./DocShare) |
 | **LabNote Cloud** | *(Théo Enderson Conceição de Jesus)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LabNote-Cloud) |
 | **PlantAdmin** | *(Maria Eduarda Mascarenhas da Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PlantAdmin) |
-| **Salvaí** | *(Arthur Felipe Dantas Melo)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Salvai) |
+| **Salvaí** | *(Arthur Felipe Dantas Melo)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./Salvai) |
 | **VitaliSalus Data Hub** | *(Felipe Osni Santos Moura)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./VitaliSalus-Data-Hub) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
