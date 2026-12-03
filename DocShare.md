@@ -21,7 +21,7 @@ O **DocShare** é uma solução instalada diretamente na rede da sua empresa par
 
 Diferente de plataformas que cobram assinaturas mensais por usuário e armazenam seus arquivos fora da instituição, o **DocShare** é implantado **dentro da sua estrutura física**, garantindo velocidade máxima na rede local e controle integral dos dados:
 
-1. **Aquisição dos Equipamentos:** A instituição providencia os servidores locais, os equipamentos de rede e as estações de trabalho listados na tabela abaixo.
+1. **Aquisição dos Equipamentos:** A instituição providencia os servidores locais, os equipamentos de rede listados na tabela abaixo.
 2. **Instalação Chave na Mão:** A equipe técnica da **Miguel Carvalho** realiza toda a instalação do sistema, configuração de segurança e integração com os equipamentos da sua rede.
 3. **Acesso Interno Simplificado:**  Após a instalação, o gestor acessa os painéis pelo navegador de qualquer computador conectado à rede da empresa (ou via acesso remoto seguro).
 
@@ -49,7 +49,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a implantação definitiva no laboratório, a coordenação pode testar todas as funcionalidades do **DocShare** através do nosso ambiente de demonstração hospedado em nuvem:
 
-- **Link de Acesso (Nuvem):** `http://3.225.62.5`
+- **Link de Acesso (Nuvem):** [http://3.225.62.5](http://3.225.62.5)
 - **Coletivo / Organização:** `teste`
 - **Usuário:** `user`
 - **Senha:** `user123`
