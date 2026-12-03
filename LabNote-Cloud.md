@@ -50,7 +50,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode ex
 - **Link de Acesso (Nuvem):** https://elabftw-theo.duckdns.org
 - **Usuário:** `demo@labnote.local`
 - **Senha:** `LabNote@2026`
-- **Vídeo Guiado de Uso:** `[Inserir link do vídeo demonstrativo para o usuário]`
+- **Vídeo Guiado de Uso:** `https://youtu.be/e2H0MCs3X5s`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel de Registros (Experimentos / Atividades):** Ao entrar, abra um registro já cadastrado para visualizar a descrição detalhada, as etiquetas de categoria e a lista de etapas (checklist) que orienta a execução da rotina.
