@@ -47,9 +47,9 @@ Para que nossa equipe instale o sistema e ele atenda múltiplos usuários simult
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do assistente através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `[https://inserir-link-da-demo-na-nuvem.com]`
-* **Usuário:** `[usuario@demo.com]`
-* **Senha:** `[S1mples]`
+* **Link de Acesso (Nuvem):** `http://98.88.31.47/`
+* **Usuário:** `caninzao@gmail.com`
+* **Senha:** `123456`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Tela Inicial do Assistente:** Ao entrar, observe a interface limpa e intuitiva de conversação, pronta para receber perguntas em português sem exigir treinamento técnico.
