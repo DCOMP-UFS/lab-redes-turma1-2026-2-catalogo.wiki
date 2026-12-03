@@ -60,9 +60,9 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão atendendo simu
 
 Antes de adquirir os equipamentos ou agendar a instalação local nos laboratórios, a coordenação do grupo pode testar todas as funcionalidades da plataforma através do nosso ambiente de demonstração hospedado na nuvem:
 
-- **Link de Acesso (Nuvem):** ``
-- **Usuário:** ``
-- **Senha:** ``
+- **Link de Acesso (Nuvem):** `https://54.164.197.120.sslip.io/`
+- **Usuário:** `safradata@email.com`
+- **Senha:** `safradata123`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel Principal:** Ao entrar, observe a tela inicial organizada com os modelos de dados e relatórios disponíveis, pronta para exploração visual sem necessidade de programação.
