@@ -8,7 +8,7 @@
 
 ## 1. O que é e para que serve?
 
-O **DocShare** é uma solução instalada diretamente na rede da sua empresa para ajudar gestores a catalogar, pesquisar e compartilhar atas, ofícios, relatórios, projetos e produções científicas com total privacidade e controle local.
+O **DocShare** é uma solução instalada diretamente na rede da sua empresa para ajudar gestores e equipes a catalogar, pesquisar e compartilhar atas, ofícios, relatórios, projetos e produções científicas com total privacidade e controle local.
 
 **Principais benefícios para a organização:**
 - **Autonomia e Privacidade Total:** Todos os documentos, históricos e registros ficam armazenados exclusivamente nos servidores locais da própria instituição, sem mensalidades de nuvem e sem depender de internet externa para funcionar.
@@ -49,15 +49,18 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a implantação definitiva no laboratório, a coordenação pode testar todas as funcionalidades do **DocShare** através do nosso ambiente de demonstração hospedado em nuvem:
 
-- **Link de Acesso (Nuvem):** `http://<IP-OU-DOMINIO-DA-INSTANCIA-AWS>`
-- **Coletivo / Organização:** `gpisec`
-- **Usuário:** `admin`
-- **Senha:** `admin123`
+- **Link de Acesso (Nuvem):** `http://3.225.62.5`
+- **Coletivo / Organização:** `teste`
+- **Usuário:** `user`
+- **Senha:** `user123`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel Principal e Acervo:** Ao entrar no sistema, observe a visualização limpa dos documentos catalogados, com pré-visualização das páginas, contagem de itens e filtros rápidos na barra lateral.
 2. **Envio e Leitura Inteligente:** Clique no botão **Upload** (Envio) no menu superior e selecione qualquer arquivo PDF ou documento digitalizado para acompanhar o processamento automático do conteúdo.
 3. **Pesquisa e Organização:** Utilize a barra de busca no topo da tela para pesquisar uma palavra que esteja dentro do texto do arquivo enviado e explore os menus **Tags** (Etiquetas) e **Correspondent** (Correspondentes) para filtrar o acervo.
+
+### Vídeo de Demonstração:
+Caso encontre alguma dificuldade no primeiro acesso, é recomendado assistir o [vídeo explicativo da ferramenta](https://youtu.be/G4w6u3CYABI), que cobre toda a configuração inicial.
 
 *(Nota: Este ambiente de demonstração utiliza dados de teste e é reiniciado automaticamente a cada 24 horas).*
 
