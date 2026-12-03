@@ -48,7 +48,7 @@ Para que nossa equipe instale o sistema e ele opere com alta velocidade mesmo co
 
 Antes de adquirir os equipamentos ou agendar a instalação local, assista à demonstração rápida ou teste todas as funcionalidades do **NuvemCore** no nosso ambiente na nuvem:
 
-> 🎥 **Vídeo de Demonstração (1 minuto):** [Assistir à apresentação do NuvemCore no Google Drive](https://youtu.be/OXT3JnzC7-c)
+> 🎥 **Vídeo de Demonstração (1 minuto):** [Assistir à apresentação do NuvemCore no YouTube](https://youtu.be/OXT3JnzC7-c)
 
 * **Link de Acesso (Nuvem):** [https://nuvemcore.3.208.142.236.nip.io](https://nuvemcore.3.208.142.236.nip.io)
 * **Link da Agenda Integrada:** [Acessar Agenda Integrada do NuvemCore](https://nuvemcore.3.208.142.236.nip.io/caldav/.web/)
