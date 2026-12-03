@@ -48,7 +48,7 @@ Equipamentos do projeto de rede do Laboratório CT12 (Sala 201, CT-12), com pre�
 
 Ambiente de demonstração hospedado na AWS Academy:
 
-- **Link de Acesso:** https://184.196.32.56
+- **Link de Acesso:** http://184.196.32.56
 - **Usuário:** `turma@ct12.local`
 - **Senha:** `123456`
 
