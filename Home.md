@@ -78,7 +78,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **IscaShield** | *(João Vitor Soares Bispo)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./IscaShield) |
 | **LabSense** | *(Pedro Guilherme Andrade Oliveira)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./LabSense) |
 | **SciGuard** | *(Lucas Santana Leal)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SciGuard) |
-| **VigiaNet** | *(Breno Thiago Argemiro Santos)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./VigiaNet) |
+| **VigiaNet** | *(Breno Thiago Argemiro Santos)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./VigiaNet) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
