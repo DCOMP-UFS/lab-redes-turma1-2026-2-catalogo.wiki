@@ -53,15 +53,15 @@ seguinte estrutura física local:
 
 | Equipamento | Especificação Mínima (Para Cotação) | Obrigatório? | Para que serve na solução? |
 | :--- | :--- | :---: | :--- |
-| **Servidor local** | Servidor de rack 2U, 2 processadores, 64 GB de memória, 2 discos espelhados, 2 portas de rede de 10 Gb/s (referência: HPE ProLiant DL380 Gen11). Para redes pequenas, basta um mini PC de 4 núcleos, 8 GB e 256 GB de SSD | Sim | **Equipamento principal**, onde o sistema é instalado e os dados ficam guardados. |
-| **Firewall de borda** | Firewall corporativo com três zonas e inspeção de tráfego (referência: Sophos XGS 138) | Sim | Protege o servidor e os laboratórios e separa a rede interna da rede do campus. |
+| **Servidor local** | Servidor de rack 2U, 2 processadores, 64 GB de memória, discos espelhados, fonte redundante, 2 portas de rede (referência: Arquimedes Corporativo S). Para redes pequenas, basta um mini PC de 4 núcleos, 8 GB e 256 GB de SSD | Sim | **Equipamento principal**, onde o sistema é instalado e os dados ficam guardados. |
+| **Firewall de borda** | Firewall corporativo com três zonas e inspeção de tráfego (referência: Check Point 1535 Appliance) | Sim | Protege o servidor e os laboratórios e separa a rede interna da rede do campus. |
 | **Switch principal** | Switch gerenciável de 48 portas com 6 portas de 10 Gb/s e roteamento (referência: TP-Link SG6654X) | Sim | Centro da rede: liga os laboratórios, o servidor e o firewall. |
 | **Switches das salas** | Switch gerenciável de 48 portas com 4 portas de 10 Gb/s (referência: TP-Link SG3452X), um por sala | Sim | Liga as bancadas e informa ao sistema em que tomada cada equipamento está. |
 | **Pontos de acesso sem fio** | Wi-Fi 6 de teto (referência: TP-Link EAP670), 1 a 2 por sala | Recomendado | Rede sem fio dos pesquisadores, também acompanhada pelo sistema. |
 | **Nobreak** | Nobreak senoidal de 3 kVA, um por rack (referência: SMS New Easy Pro 3200VA) | Recomendado | Protege servidor e rede contra quedas de energia e evita perda de dados. |
 
 > **Resumo para o Setor de Compras:** para os laboratórios CT-09 e CT-12 o projeto completo (servidor, firewall,
-> switches, Wi-Fi, nobreaks, racks e cabeamento) soma **R$ 121.779,45**, com preços de atas públicas vigentes; a
+> switches, Wi-Fi, nobreaks, racks e cabeamento) soma **R$ 80.006,27**, com preços de atas públicas vigentes; a
 > lista detalhada está na planilha do projeto. Se a instituição já tiver rede e firewall funcionando, o único
 > investimento obrigatório é o servidor local e um nobreak.
 
