@@ -2,6 +2,10 @@
 
 > **Responsável:** João Pedro Andrade Sá Gonzaga · **Categoria:** Produtividade e Gestão Web
 
+> ▶️ **[Assistir à apresentação do Dcomp notes](https://drive.google.com/file/d/1oszlfExjU1w70EzGhAcoLDBZOwidt8rv/view?usp=sharing)**
+>
+> 🌐 **[Abrir a demonstração](https://52.3.114.126.sslip.io/)**
+
 ## Sobre o serviço
 
 O Dcomp notes é uma wiki para reunir informações, tutoriais e procedimentos em um só lugar. As páginas podem ser consultadas no navegador e organizadas por assuntos. Pessoas autorizadas também podem editar o conteúdo e acompanhar as alterações pelo histórico.
@@ -27,6 +31,16 @@ O cadastro está aberto para a demonstração e não exige confirmação do e-ma
 
 Eu sou responsável por iniciar a demonstração na AWS e verificar sua disponibilidade. Se a página não abrir, avise-me para que eu confira o serviço. O acesso também depende da rede usada pelo visitante; o teste dentro da rede da UFS ainda precisa ser realizado.
 
+## Como funciona
+
+```mermaid
+flowchart LR
+  A["Usuário no navegador"] -->|HTTPS| B["Dcomp notes"]
+  B --> C["Páginas, pesquisa e histórico"]
+```
+
+Na demonstração, a aplicação está hospedada na AWS. A equipe pode acessar as páginas pelo navegador enquanto o ambiente estiver ativo.
+
 ## Implantação proposta
 
 A solução pode ser instalada em um computador ou servidor conectado à rede da instituição. Antes da implantação, é necessário levantar a quantidade de usuários, a rede disponível, as permissões, a rotina de cópias de segurança e as necessidades de manutenção. Depois da configuração, serão feitos testes de acesso, edição e recuperação das informações.
@@ -45,4 +59,4 @@ O detalhamento do projeto e das fontes está no [repositório individual da disc
 
 **Responsável:** João Pedro Andrade Sá Gonzaga. O prazo e as condições de suporte serão definidos conforme a implantação.
 
-A solução utiliza [DokuWiki](https://www.dokuwiki.org/dokuwiki), software livre distribuído sob GPL v2. O vídeo de apresentação está em preparação.
+A solução utiliza [DokuWiki](https://www.dokuwiki.org/dokuwiki), software livre distribuído sob GPL v2. A [apresentação em vídeo](https://drive.google.com/file/d/1oszlfExjU1w70EzGhAcoLDBZOwidt8rv/view?usp=sharing) mostra a proposta e as funcionalidades do serviço.
