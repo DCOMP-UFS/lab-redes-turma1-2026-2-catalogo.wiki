@@ -89,7 +89,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **Dcomp notes** | *(João Pedro Andrade Sá Gonzaga)* | 🟢 Baixo (preliminar; estações existentes) | [📘 Acessar Manual](./comp-wiki) |
+| **Dcomp notes** | *(João Pedro Andrade Sá Gonzaga)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./comp-wiki) |
 | **DocShare** | *(Miguel Pereira Corado Carvalho)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./DocShare) |
 | **LabNote Cloud** | *(Théo Enderson Conceição de Jesus)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./LabNote-Cloud) |
 | **PlantAdmin** | *(Maria Eduarda Mascarenhas da Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./PlantAdmin) |
