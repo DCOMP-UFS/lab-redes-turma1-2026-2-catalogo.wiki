@@ -43,13 +43,16 @@ Essas especificações são ponto de partida para levantamento, não uma garanti
 
 O endereço usa HTTPS na porta padrão **443** e depende do IP elástico reservado. A wiki só responde enquanto o Learner Lab e a instância estiverem ativos. Em 06/12/2026 a página respondeu externamente com HTTPS válido e o instalador retornou 403. Esse teste não foi realizado na rede da UFS.
 
-**Atenção ao cadastro:** o formulário está disponível, mas solicita envio de senha por e-mail e não foi identificado um programa de envio de e-mail no contêiner. O recebimento da senha e a criação de contas pelos colegas ainda não foram comprovados; não depender desse fluxo na apresentação sem testá-lo. Use dados fictícios.
+### Como criar conta e entrar
 
-1. Abra a página inicial e navegue pelos exemplos de redes e computação.
-2. Com uma conta previamente funcional, entre e acrescente uma frase fictícia em uma página permitida.
-3. Salve e abra o histórico para comparar versões. Uma segunda pessoa pode editar a mesma página e repetir a consulta.
+1. Acesse [Dcomp notes](https://52.3.114.126.sslip.io/) e clique em **Cadastre-se**.
+2. Escolha um nome de usuário e uma senha própria, repita a senha e preencha nome e e-mail. Clique em **Cadastre-se**. A senha é escolhida na tela: não é necessário esperar uma senha por e-mail.
+3. Clique em **Entrar** e informe o nome de usuário e a senha que você acabou de escolher.
+4. Abra o [roteiro de demonstração](https://52.3.114.126.sslip.io/demonstracao:roteiro), edite uma página permitida usando conteúdo fictício, salve e consulte **Revisões anteriores**.
 
-A edição colaborativa na EC2 e o acesso a partir de um computador do DCOMP precisam ser confirmados antes da apresentação. O [roteiro operacional](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/iac/operacao-demonstracao-aws.md) explica como iniciar a demonstração.
+O cadastro é temporariamente aberto para a turma: qualquer pessoa com acesso ao endereço pode criar conta sem confirmação de e-mail. Não use senha de outro serviço nem publique dados reais. A recuperação de senha por e-mail não está configurada; guarde sua senha. Uma conta fictícia foi cadastrada, autenticada e conseguiu salvar uma página de teste em 06/12/2026. O acesso a partir do DCOMP e a colaboração simultânea ainda precisam ser verificados.
+
+O [roteiro operacional](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/iac/operacao-demonstracao-aws.md) explica como iniciar a demonstração e fechar o cadastro após a aula.
 
 ### Se a página não abrir no DCOMP
 
