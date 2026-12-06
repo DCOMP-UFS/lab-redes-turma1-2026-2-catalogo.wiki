@@ -1,73 +1,48 @@
-# Manual executivo: Dcomp notes
+# 📘 Manual Executivo: Dcomp notes
 
-> **Fornecedor e responsável:** João Pedro Andrade Sá Gonzaga  
-> **Categoria:** Produtividade e Gestão Web  
-> **Implantação proposta:** instalação local assistida; demonstração acadêmica separada na AWS.
+> **Responsável:** João Pedro Andrade Sá Gonzaga · **Categoria:** Produtividade e Gestão Web
 
-## 1. O que é e para que serve?
+## Sobre o serviço
 
-O Dcomp notes reúne orientações, tutoriais e informações de uma equipe em páginas que podem ser consultadas pelo navegador. Em vez de procurar instruções em vários arquivos, as pessoas podem pesquisar, acompanhar revisões e atualizar o conteúdo conforme suas permissões.
+O Dcomp notes é uma wiki para reunir informações, tutoriais e procedimentos em um só lugar. As páginas podem ser consultadas no navegador e organizadas por assuntos. Pessoas autorizadas também podem editar o conteúdo e acompanhar as alterações pelo histórico.
 
-- **Organização:** agrupa conteúdos por assunto para facilitar a consulta.
-- **Colaboração:** pessoas autorizadas podem criar e atualizar páginas.
-- **Histórico:** versões anteriores ajudam a identificar alterações e recuperar informações.
+A demonstração traz páginas sobre computação, redes e Alan Turing. Para uso no FarmaToxLab, o conteúdo e as permissões devem ser definidos e revisados pela equipe responsável.
 
-As páginas atuais sobre computação são demonstrativas. Procedimentos do FarmaToxLab só devem ser publicados após revisão dos responsáveis.
+### Funcionalidades
 
-## 2. Como funciona a implantação local
+- Criação e edição de páginas de forma colaborativa.
+- Pesquisa de informações por palavras-chave.
+- Histórico de versões e acompanhamento das alterações.
+- Controle de acesso por usuário e permissões.
 
-1. Levantar usuários, rede existente, conteúdo, necessidades de acesso e manutenção.
-2. Preparar um computador ou servidor adequado, armazenamento persistente e conexão à rede interna.
-3. Instalar a solução, configurar contas, permissões e cópias de segurança e orientar a equipe.
-4. Testar acesso, edição, histórico e restauração antes de disponibilizar o serviço.
+## Experimente a demonstração
 
-A instalação local no FarmaToxLab ainda é uma proposta; a demonstração existente está na nuvem e depende da sessão acadêmica ativa. Implantação, prazos e suporte dependem de acordo com a instituição.
+Acesse **[Dcomp notes](https://52.3.114.126.sslip.io/)** no navegador. O endereço usa HTTPS, na porta padrão **443**.
 
-## 3. Estrutura necessária
+1. Clique em **Cadastre-se** e informe seu nome, e-mail, nome de usuário e uma senha criada por você.
+2. Entre com o usuário e a senha escolhidos. Não é necessário esperar senha por e-mail.
+3. Abra uma das páginas, como o [roteiro de demonstração](https://52.3.114.126.sslip.io/demonstracao:roteiro). Faça uma edição de teste, salve e confira as **Revisões anteriores**.
 
-| Item | Especificação inicial para planejamento | Necessidade |
-| --- | --- | --- |
-| Computador ou servidor | CPU de 64 bits, 2 núcleos, 4 GB de RAM, SSD de 120 GB e porta Gigabit; referência inicial, sujeita ao volume de dados e uso simultâneo | Necessário para instalação local; pode ser equipamento existente adequado |
-| Rede local | Conectividade Ethernet, roteador e switch com portas disponíveis e regras aprovadas | Necessária |
-| Computadores dos usuários | Navegador atualizado e acesso autorizado à rede | Necessários |
-| Nobreak | Capacidade e autonomia definidas pela potência medida dos equipamentos | Recomendado |
-| Backup independente | Armazenamento separado para cópias periódicas e teste de restauração | Recomendado |
+O cadastro está aberto para a demonstração e não exige confirmação do e-mail. Use uma senha exclusiva e informações fictícias nos testes. A recuperação de senha por e-mail ainda não está configurada.
 
-Essas especificações são ponto de partida para levantamento, não uma garantia de desempenho nem uma cotação.
+Eu sou responsável por iniciar a demonstração na AWS e verificar sua disponibilidade. Se a página não abrir, avise-me para que eu confira o serviço. O acesso também depende da rede usada pelo visitante; o teste dentro da rede da UFS ainda precisa ser realizado.
 
-**Estimativa de infraestrutura da sala:** o levantamento parcial de 03/12/2026 soma **R$ 11.569,52**, incluindo dois switches, dois APs, painéis e parte dos conectores e cordões. Não é o preço do software nem o custo total da implantação: faltam computadores, gateway, rack, energia, cabeamento medido, instalação e outros itens. Os valores misturam referência de ata e varejo; a vigência da ata e a disponibilidade precisam ser confirmadas. O projeto da sala prevê infraestrutura adicional para as estações; consulte o [projeto físico](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/docs/projeto-fisico.md) e a [lista de materiais](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/docs/lista-materiais.csv).
+## Implantação proposta
 
-## 4. Experimente a demonstração
+A solução pode ser instalada em um computador ou servidor conectado à rede da instituição. Antes da implantação, é necessário levantar a quantidade de usuários, a rede disponível, as permissões, a rotina de cópias de segurança e as necessidades de manutenção. Depois da configuração, serão feitos testes de acesso, edição e recuperação das informações.
 
-**Endereço:** https://52.3.114.126.sslip.io/
+A instalação no FarmaToxLab é uma proposta; a demonstração atual está hospedada em ambiente acadêmico na AWS. Condições de implantação, prazo e suporte dependem de definição com a instituição.
 
-O endereço usa HTTPS na porta padrão **443** e depende do IP elástico reservado. A wiki só responde enquanto o Learner Lab e a instância estiverem ativos. Em 06/12/2026 a página respondeu externamente com HTTPS válido e o instalador retornou 403. Esse teste não foi realizado na rede da UFS.
+## Investimento estimado
 
-### Como criar conta e entrar
+Para um cenário inicial de laboratório com **48 computadores já disponíveis**, a pesquisa de materiais soma **R$ 25.048,12** em itens com preço, incluindo equipamentos de rede, cabeamento estimado, rack, energia e um computador para o serviço. O DokuWiki é software livre e essa soma se refere à infraestrutura proposta.
 
-1. Acesse [Dcomp notes](https://52.3.114.126.sslip.io/) e clique em **Cadastre-se**.
-2. Escolha um nome de usuário e uma senha própria, repita a senha e preencha nome e e-mail. Clique em **Cadastre-se**. A senha é escolhida na tela: não é necessário esperar uma senha por e-mail.
-3. Clique em **Entrar** e informe o nome de usuário e a senha que você acabou de escolher.
-4. Abra o [roteiro de demonstração](https://52.3.114.126.sslip.io/demonstracao:roteiro), edite uma página permitida usando conteúdo fictício, salve e consulte **Revisões anteriores**.
+**Faixa preliminar: 🟢 baixo, até R$ 50.000.** A soma não inclui instalação, acessórios, frete e outros custos ainda não dimensionados; por isso, o valor final e até a faixa podem mudar após a medição da sala e novas cotações. Preços, estoque e condições devem ser confirmados antes de qualquer compra.
 
-O cadastro é temporariamente aberto para a turma: qualquer pessoa com acesso ao endereço pode criar conta sem confirmação de e-mail. Não use senha de outro serviço nem publique dados reais. A recuperação de senha por e-mail não está configurada; guarde sua senha. Uma conta fictícia foi cadastrada, autenticada e conseguiu salvar uma página de teste em 06/12/2026. O acesso a partir do DCOMP e a colaboração simultânea ainda precisam ser verificados.
+O detalhamento do projeto e das fontes está no [repositório individual da disciplina](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/docs/orcamento-estimativo-2026-12-06.md), cujo acesso é restrito.
 
-O [roteiro operacional](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/iac/operacao-demonstracao-aws.md) explica como iniciar a demonstração e fechar o cadastro após a aula.
+## Suporte e apresentação
 
-### Se a página não abrir no DCOMP
+**Responsável:** João Pedro Andrade Sá Gonzaga. O prazo e as condições de suporte serão definidos conforme a implantação.
 
-1. Confira se o Learner Lab está ativo, a instância está executando e o mesmo endereço abre por HTTPS em um celular usando dados móveis.
-2. Se abrir no celular mas não em um computador da UFS, anote o horário e a mensagem, e peça à equipe de rede para verificar DNS e acesso HTTPS de saída ao endereço e à porta 443. A configuração da AWS não pode garantir a liberação na rede da universidade.
-3. Se não abrir em nenhuma rede, consulte o roteiro operacional para verificar instância, Apache, contêiner, endereço e certificado. Não ignore avisos de certificado.
-
-## 5. Suporte e documentação
-
-**Responsável:** João Pedro Andrade Sá Gonzaga. Prazo e condições de implantação e suporte: a definir. O [manual técnico](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/iac/README.md) descreve a instalação proposta; o [roteiro de vídeo](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/catalogo/roteiro-video.md) organiza a apresentação.
-
-O serviço usa o software livre [DokuWiki](https://www.dokuwiki.org/dokuwiki), sob GPL v2; os avisos e a licença devem ser preservados. Não foi feita implantação definitiva na rede institucional.
-
-Os links para o repositório individual podem exigir acesso à organização.
-
-## 6. Demonstração em vídeo
-
-O vídeo de apresentação ainda precisa ser gravado e publicado. O [roteiro de vídeo](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-jpedro-gonzaga/blob/main/catalogo/roteiro-video.md) organiza a demonstração do acesso, conteúdo e histórico.
+A solução utiliza [DokuWiki](https://www.dokuwiki.org/dokuwiki), software livre distribuído sob GPL v2. O vídeo de apresentação está em preparação.
