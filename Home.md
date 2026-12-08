@@ -61,7 +61,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
 | **DataPortal** | *(Diogo Santos Pires Jandiroba)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./DataPortal) |
-| **SerigyTech** | *(Vinicius Leite Xavier)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-catalogo/wiki/SerigyTech-%E2%80%90-Vincius-Leite-Xavier) |
+| **SerigyTech** | *(Vinicius Leite Xavier)* | 🟡 Médio *(de R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-catalogo/wiki/SerigyTech-%E2%80%90-Vincius-Leite-Xavier) |
 | **NeuroView** | *(Beatriz Baroni Sousa)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NeuroView) |
 | **VisioMapa** | *(João Pedro Mello Lima)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./VisioMapa) |
 
