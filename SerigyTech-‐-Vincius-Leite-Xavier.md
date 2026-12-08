@@ -49,6 +49,11 @@ Antes de adquirir os equipamentos ou agendar a instalação física no laborató
 
 * **Link de Acesso (Nuvem):** `http://100.59.105.87:8080/insecure/rs:fill:700:500/g:sm/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp`
 
+* **Sequência de comandos para testar a minha aplicação:
+`http://100.59.105.87:8080/insecure/rs:fill:700:500/bl:10/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp`
+`http://100.59.105.87:8080/insecure/rs:fill:700:500/sh:1.5/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp` 
+`http://100.59.105.87:8080/insecure/rs:fill:700:500/rot:90/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp`
+`http://100.59.105.87:8080/health`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel Principal:** Ao acessar o endereço de demonstração, observe o comparativo em tempo real entre o tamanho original de uma prancha arquitetônica pesada (em megabytes) e a versão otimizada entregue instantaneamente ao navegador.
