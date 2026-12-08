@@ -71,7 +71,7 @@ Antes da implantação ou durante a avaliação da solução, é possível acess
 
 **Link de Acesso:**
 
-https://ec2-184-196-130-243.compute-1.amazonaws.com
+https://ec2-184-196-130-243.compute-1.amazonaws.com/admin
 
 A plataforma permite explorar as funcionalidades de criação, publicação e gerenciamento de formulários digitais, possibilitando compreender como a solução pode ser utilizada nas pesquisas desenvolvidas pelo Laboratório da Cidade.
 
