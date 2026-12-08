@@ -49,17 +49,66 @@ Antes de adquirir os equipamentos ou agendar a instalação física no laborató
 
 * **Link de Acesso (Nuvem):** `http://100.59.105.87:8080/insecure/rs:fill:700:500/g:sm/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp`
 
-* **Sequência de comandos para testar a minha aplicação:**
-`http://100.59.105.87:8080/insecure/rs:fill:700:500/bl:10/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp`
+# Sequência de Comandos para Testar a Aplicação (imgproxy)
 
+Abaixo estão os endpoints e comandos prontos para validar o funcionamento e os filtros de processamento de imagem da sua instância do **imgproxy**.
 
-`http://100.59.105.87:8080/insecure/rs:fill:700:500/sh:1.5/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp` 
+---
 
+## 1. Verificar Saúde do Serviço (Healthcheck)
+Valida se o servidor está ativo e respondendo às requisições HTTP.
 
-`http://100.59.105.87:8080/insecure/rs:fill:700:500/rot:90/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp`
+* **URL Direta:** [http://100.59.105.87:8080/health](http://100.59.105.87:8080/health)
+* **Comando Terminal:**
+  ```bash
+  curl -i "http://100.59.105.87:8080/health"
+  ```
 
+---
 
-`http://100.59.105.87:8080/health`
+## 2. Efeito de Desfoque (Blur)
+Redimensiona a imagem para `700x500` (preenchimento) e aplica desfoque gaussiano (`bl:10`).
+
+* **URL Direta:** [Visualizar imagem com Blur](http://100.59.105.87:8080/insecure/rs:fill:700:500/bl:10/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp)
+* **Comando Terminal (baixar arquivo):**
+  ```bash
+  curl -s "http://100.59.105.87:8080/insecure/rs:fill:700:500/bl:10/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp" -o teste_blur.webp
+  ```
+
+---
+
+## 3. Efeito de Nitidez (Sharpen)
+Redimensiona a imagem para `700x500` e realça os contornos e detalhes (`sh:1.5`).
+
+* **URL Direta:** [Visualizar imagem com Sharpen](http://100.59.105.87:8080/insecure/rs:fill:700:500/sh:1.5/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp)
+* **Comando Terminal (baixar arquivo):**
+  ```bash
+  curl -s "http://100.59.105.87:8080/insecure/rs:fill:700:500/sh:1.5/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp" -o teste_sharpen.webp
+  ```
+
+---
+
+## 4. Rotação de Imagem (Rotate)
+Redimensiona a imagem para `700x500` e rotaciona em 90 graus (`rot:90`).
+
+* **URL Direta:** [Visualizar imagem Rotacionada](http://100.59.105.87:8080/insecure/rs:fill:700:500/rot:90/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp)
+* **Comando Terminal (baixar arquivo):**
+  ```bash
+  curl -s "http://100.59.105.87:8080/insecure/rs:fill:700:500/rot:90/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp" -o teste_rotacao.webp
+  ```
+
+---
+
+## ⚡ Executar Todos os Testes de Uma Vez
+Copie e cole o bloco abaixo no seu terminal para testar o healthcheck e baixar todas as imagens de teste simultaneamente:
+
+```bash
+curl -i "http://100.59.105.87:8080/health" && \
+curl -s "http://100.59.105.87:8080/insecure/rs:fill:700:500/bl:10/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp" -o teste_blur.webp && \
+curl -s "http://100.59.105.87:8080/insecure/rs:fill:700:500/sh:1.5/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp" -o teste_sharpen.webp && \
+curl -s "http://100.59.105.87:8080/insecure/rs:fill:700:500/rot:90/plain/https://images.unsplash.com/photo-1506744038136-46273834b3fb@webp" -o teste_rotacao.webp && \
+ls -lh teste_*.webp
+````
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 1. **Painel Principal:** Ao acessar o endereço de demonstração, observe o comparativo em tempo real entre o tamanho original de uma prancha arquitetônica pesada (em megabytes) e a versão otimizada entregue instantaneamente ao navegador.
