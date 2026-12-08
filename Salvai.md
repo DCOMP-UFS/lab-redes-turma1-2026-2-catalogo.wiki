@@ -56,6 +56,8 @@ A estrutura abaixo é uma **referência de dimensionamento para uma equipe peque
 
 Antes de uma instalação local, é possível conhecer o funcionamento do **Salvaí** em um ambiente de demonstração hospedado na **AWS EC2**. O serviço pode ser acessado pelo navegador, e os favoritos cadastrados permanecem armazenados mesmo após o reinício do contêiner.
 
+OBS: USUÁRIO- ADM // SENHA- ADM
+
 - **Link da demonstração:** [Acessar o Salvaí](https://salvai.tail429159.ts.net/)
 - **Endereço:** `https://salvai.tail429159.ts.net/`
 - **Vídeo de demonstração:** [Assistir à apresentação e aos testes](https://www.youtube.com/watch?v=TIYCaBPzO6A)
