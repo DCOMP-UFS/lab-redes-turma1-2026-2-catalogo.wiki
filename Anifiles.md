@@ -67,7 +67,7 @@ A capacidade adequada para produção depende do tamanho dos arquivos, quantidad
 
 ### Acessar e enviar arquivos
 
-1. Abra o endereço informado pelo administrador (`http://IP_PUBLICO_DA_EC2:8080` na demonstração).
+1. Abra o endereço informado pelo administrador (`http://32.199.167.84:8080` na demonstração).
 2. Selecione a opção de envio de arquivos e escolha o arquivo desejado.
 3. Configure as opções de expiração, senha ou limite de downloads, quando disponíveis.
 4. Envie o arquivo e copie o link gerado.
