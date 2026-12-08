@@ -1,6 +1,6 @@
 # 📘 Manual Executivo: ProcessLab Analytics
 
-> **Empresa Fornecedora:** Cézar Augusto Nascimento Dias  
+> **Empresa Fornecedora:** Cézar Augusto Nascimento Dias 'cezar.prataa@gmail.com'
 > **Categoria do Serviço:** Dados e BI  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe  
 
@@ -71,5 +71,5 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 ## 5. Suporte e Implantação
 
 * **Empresa Responsável:** Cézar Augusto Nascimento Dias
-* **Consultor Técnico:** Cézar Augusto Nascimento Dias
+* **Consultor Técnico:** Cézar Augusto Nascimento Dias 'cezar.prataa@gmail.com'
 * **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na empresa
