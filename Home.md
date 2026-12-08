@@ -74,7 +74,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **2FALabs** | *(Vinicius Viana Amaral Furtado)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./2FALabs) |
+| **2FALabs** | *(Vinicius Viana Amaral Furtado)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./2FALabs) |
 | **IscaShield** | *(João Vitor Soares Bispo)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./IscaShield) |
 | **LabSense** | *(Pedro Guilherme Andrade Oliveira)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./LabSense) |
 | **SciGuard** | *(Lucas Santana Leal)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SciGuard) |
