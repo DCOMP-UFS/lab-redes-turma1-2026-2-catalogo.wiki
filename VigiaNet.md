@@ -72,9 +72,9 @@ seguinte estrutura física local:
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do
 sistema no nosso ambiente de demonstração na nuvem:
 
-* **Link de Acesso (Nuvem):** `https://vigianet.3-94-157-72.sslip.io`
+* **Link de Acesso (Nuvem):** [https://vigianet.3-94-157-72.sslip.io](https://vigianet.3-94-157-72.sslip.io)
 * **Usuário:** não há; o acesso é só por senha
-* **Senha:** entregue à avaliadora junto com o projeto (o ambiente está aberto na Internet)
+* **Senha:** `Vigia-Kv8er7dtNeZb`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 
