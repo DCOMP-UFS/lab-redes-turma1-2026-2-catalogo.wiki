@@ -119,7 +119,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | **Bagis** | *(Matheus Evangelista Oliveira da Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Bagis) |
 | **Doxa Tech.** | *(Cauet Mendes Franca de Aguiar)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Doxa-Tech) |
 | **FormuLink** | *(Luiz Antônio Santos Biano)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./FormuLink) |
-| **SurveyFlow** | *(Thiago Santana Souza)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./Pesquisa-Publica) |
+| **SurveyFlow** | *(Thiago Santana Souza)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./SurveyFlow) |
 | **SafraData** | *(Lucas Dantas Vasconcelos)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./SafraData) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
