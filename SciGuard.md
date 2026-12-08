@@ -49,6 +49,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa p
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar as principais funcionalidades no nosso ambiente de demonstração hospedado na nuvem:
 
+* *Link da Landing Page:* http://52.5.6.7
 * *Link de Acesso (Nuvem):* http://52.5.6.7.sslip.io
 * *Usuário:* Lucas
 * *Senha:* M2925h$4Wexwp@ojR8!&SKaqJ
@@ -60,6 +61,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 
 (Nota: este ambiente é apenas para demonstração. Os dados são fictícios, qualquer visitante pode alterar a configuração e o ambiente pode ficar indisponível fora dos períodos de avaliação.)
 
+[Vídeo de demonstração](https://youtu.be/Tv3HdgN8A30) 
 ---
 
 ## 5. Suporte e Implantação
