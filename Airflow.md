@@ -57,7 +57,7 @@ Para que nossa equipe instale o sistema e ele opere adequadamente em ambientes d
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode conhecer as principais funcionalidades do sistema por meio do nosso ambiente de demonstração hospedado na **AWS Academy**, utilizando uma instância EC2 com Ubuntu Server.
 
-- **Link de Acesso (Nuvem):** https://54.88.89.222.sslip.io/
+- **Link de Acesso (Nuvem):** https://54.88.89.222.sslip.io/  -> verifique se ao clicar o ip é o final 222.
 - **Usuário (Primeira Autenticação — Nginx):** `turma`
 - **Senha (Primeira Autenticação):** Fornecida pela equipe responsável.
 - **Usuário (Segunda Autenticação — Airflow):** `aluno` (visualização) ou `admin` (execução e administração).
