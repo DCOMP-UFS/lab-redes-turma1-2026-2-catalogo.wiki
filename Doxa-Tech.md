@@ -78,3 +78,6 @@ O funcionamento do DOXA TECH depende da integração entre a infraestrutura de r
 A rede fornece a conectividade necessária; os serviços organizam a comunicação e o gerenciamento; a infraestrutura em nuvem disponibiliza a aplicação; e o Bitpoll oferece a funcionalidade utilizada pelos usuários.
 
 Dessa forma, o projeto reúne infraestrutura física, arquitetura lógica, serviços de rede e implantação de aplicações em uma solução tecnológica integrada.
+
+## Link de acesso
+https://doxatech.kozow.com/
