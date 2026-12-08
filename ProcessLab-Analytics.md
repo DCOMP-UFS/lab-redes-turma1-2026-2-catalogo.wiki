@@ -53,7 +53,7 @@ Para que nossa equipe instale o **ProcessLab Analytics** e ele opere com alta di
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** hhttp://3.80.223.134
+* **Link de Acesso (Nuvem):** http://3.80.223.134
 * **Usuário:** `aluno`
 * **Senha:** `aluno`
 
