@@ -1595,7 +1595,6 @@ Isso confirmou que a configuração da pasta `/iac` é capaz de reproduzir o ser
 ## Referências
 
 - [015 — projeto original](https://github.com/keven1024/015).
-- [Repositório individual do projeto de Redes](https://github.com/vinidej/projeto-lab-redes).
 - Documentação de implantação, testes e BOM do projeto OTIO/UFS — 2026.2.
 
 [Voltar ao Catálogo Principal](./Home)
