@@ -73,7 +73,8 @@ Antes da implantação ou durante a avaliação da solução, é possível acess
 
 https://ec2-184-196-130-243.compute-1.amazonaws.com/admin
 
-usuario-demo: surveyflow
+usuario-demo: surveyflow 
+
 senha: surveyflow.T1
 
 A plataforma permite explorar as funcionalidades de criação, publicação e gerenciamento de formulários digitais, possibilitando compreender como a solução pode ser utilizada nas pesquisas desenvolvidas pelo Laboratório da Cidade.
