@@ -52,7 +52,7 @@ Para que nossa equipe instale o sistema e ele opere sem lentidão, sua organiza�
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://visiomapa.98.82.51.161.nip.io/resoruce/0`
+* **Link de Acesso (Nuvem):** `http://visiomapa.98.82.51.161.nip.io/`
 * **Usuário:** `demo`
 
 > O navegador vai avisar que o certificado não é reconhecido (ambiente de demonstração). Clique em **Avançado → Continuar**.
