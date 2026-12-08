@@ -1,6 +1,6 @@
 # 📘 Manual Executivo: ProcessLab Analytics
 
-> **Empresa Fornecedora:** Cézar Augusto Nascimento Dias 'cezar.prataa@gmail.com'
+> **Empresa Fornecedora:** Cézar Augusto Nascimento Dias 'cezar.prataa@gmail.com'  
 > **Categoria do Serviço:** Dados e BI  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe  
 
