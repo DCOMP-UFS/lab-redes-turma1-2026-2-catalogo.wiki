@@ -51,10 +51,11 @@ Os clientes chegam à loja pela internet, os funcionários usam a loja e a inter
 - **Facilidade de gerenciamento:** um servidor só e um painel de administração simples.
 - **Velocidade:** a loja roda dentro da rede da empresa, com conexões Gigabit.
 ## 5. Acesso à Versão de Demonstração na Nuvem (Test Drive)
+
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-- Link de Acesso (Loja): [http://52.202.135.132]
-- Link de Acesso (Painel): [http://52.202.135.132/admin]
-- Usuário: matheus08@academico.ufs.br
-- Senha: Senha123!
-- Vídeo demonstrativo: [https://youtu.be/vmFQnDgEl6A]
+- **Link de Acesso (Loja):** [http://52.202.135.132](http://52.202.135.132)
+- **Link de Acesso (Painel):** [http://52.202.135.132/admin](http://52.202.135.132/admin)
+- **Usuário:** `matheus08@academico.ufs.br`
+- **Senha:** `Senha123!`
+- **Vídeo demonstrativo:** [https://youtu.be/vmFQnDgEl6A](https://youtu.be/vmFQnDgEl6A)
