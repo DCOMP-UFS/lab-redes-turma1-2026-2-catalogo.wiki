@@ -47,7 +47,7 @@ Para que nossa equipe instale o sistema e ele atenda múltiplos usuários simult
 
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do assistente através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `http://98.88.31.47/`
+* **Link de Acesso (Nuvem):** `http://107.23.29.45/`
 * **Usuário:** `caninzao@gmail.com`
 * **Senha:** `123456`
 
