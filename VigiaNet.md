@@ -92,7 +92,7 @@ automaticamente todos os dias às 4h.)*
 
 ### Vídeo de demonstração
 
-▶️ *Vídeo de apresentação: [link do vídeo](COLOQUE-AQUI-O-LINK-DO-VIDEO)*
+▶️ **[Assistir ao vídeo de treinamento (3 min 41 s)](https://youtu.be/0sOf6K8aqus)**: entrar no painel, encontrar um computador, investigar um equipamento desconhecido e ver o mapa da rede.
 
 ---
 
