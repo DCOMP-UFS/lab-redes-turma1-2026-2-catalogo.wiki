@@ -52,7 +52,7 @@ Antes de adquirir os equipamentos ou agendar a instalação local, assista à de
 
 * **Link de Acesso (Nuvem):** [https://nuvemcore.3.208.142.236.nip.io](https://nuvemcore.3.208.142.236.nip.io)
 * **Link da Agenda Integrada:** [Acessar Agenda Integrada do NuvemCore](https://nuvemcore.3.208.142.236.nip.io/caldav/.web/)
-* **Usuário:** `demouser`
+* **Usuário:** `userdemo`
 * **Senha:** `demonstracao`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
