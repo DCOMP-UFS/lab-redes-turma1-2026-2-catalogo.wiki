@@ -21,7 +21,7 @@ Bem-vindo à página inicial da documentação comercial e técnica do **InfraMi
 ## 🎥 Vídeo de Apresentação (Slide 10)
 
 > **Status:** Gravado  
-> **Link do Vídeo Gravado:** *(`[Assistir no YouTube/Drive](https://...)`)*  
+> **Link do Vídeo Gravado:** *(`https://drive.google.com/file/d/1yuZD5zlgMCJQk_5aJX3n6EH2DiJyLxwW/view?usp=sharing`)*  
 > **Roteiro Utilizado:** [roteiro-video-apresentacao.md](https://github.com/DCOMP-UFS/lab-redes-turma1-2026-2-repo-LucasFe3152/blob/main/landing-page/roteiro-video-apresentacao.md)
 
 ---
