@@ -2,7 +2,7 @@
 
 
 > **Empresa Fornecedora:** Felipe Osni Santos Moura  
-> **Categoria do Serviço:** Produtividade e Gestão Web
+> **Categoria do Serviço:** Produtividade e Gestão Web  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe
 
 ---
@@ -54,14 +54,17 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 * **Usuário:** `admin`
 * **Senha:** `adminADMIN!`
 
+### Roteiro de Avaliação Rápida (3 minutos):
+1. **Painel Principal:** Ao entrar, observe o Dashboard com as principais operações e o painel lateral.
+2. **Simulação Prática:** Clique no menu **Patient** e depois em **Add/Edit Patient**  para visualizar como o sistema registra e exibe pacientes.
+3. **Relatórios Gerenciais:** Acesse **Analyzers** e depois em **Analyzers List** para ver análises de laboratório.
 
-
-*(Nota: Este ambiente na nuvem utiliza dados fictícios apenas para demonstração e é reiniciado automaticamente a cada [X] horas).*
+*(Nota: Este ambiente na nuvem utiliza dados fictícios apenas para demonstração e é reiniciado automaticamente a cada 4 horas).*
 
 ---
 
 ## 5. Suporte e Implantação
 
-* **Empresa Responsável:** [Nome Sobrenome do Aluno]
-* **Consultor Técnico:** [Nome do Aluno]
-* **Prazo de Instalação Local:** [Ex: 1 a 2 dias úteis após a entrega dos equipamentos na empresa]
+* **Empresa Responsável:** Felipe Osni Santos Moura
+* **Consultor Técnico:** Felipe
+* **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na empresa
