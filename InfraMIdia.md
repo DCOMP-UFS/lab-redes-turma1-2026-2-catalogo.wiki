@@ -4,6 +4,8 @@ Bem-vindo à página inicial da documentação comercial e técnica do **InfraMi
 
 ---
 
+> **Link da solução em rede: ** *(`http://ec2-44-217-54-184.compute-1.amazonaws.com/`)*  
+
 ## 📚 Índice de Documentação
 
 | Documento | Público-Alvo | Descrição |
