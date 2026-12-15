@@ -4,7 +4,8 @@
 **Responsável técnico:** Vinícius de Jesus Carmo  
 **Software utilizado:** [015 — projeto de código aberto](https://github.com/keven1024/015)  
 **Ambiente de demonstração:** Ubuntu LTS na AWS EC2 com Docker Compose  
-**Investimento estimado em equipamentos e materiais:** R$ 57.768,04 — Médio
+**Investimento estimado em equipamentos e materiais:** R$ 57.768,04 — Médio  
+**Link do serviço:** [http://54.90.45.169:8080](http://54.90.45.169:8080)
 
 [Apresentação](#apresentação-da-solução) · [Requisitos](#requisitos) · [Primeiros passos](#manual-do-usuário) · [Testes](#testes-e-validação) · [Manual de implantação](#manual-de-implantação-em-ubuntu) · [Vídeo](#vídeo-de-demonstração)
 
