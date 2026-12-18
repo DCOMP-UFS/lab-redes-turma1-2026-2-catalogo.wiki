@@ -48,7 +48,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
 | **Sem Nome B** | *(Antonio Francisco dos Santos Reis)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Airflow) |
-| **ProcessLab Analytics** | *(Cézar Augusto Nascimento Dias)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./ProcessLab-Analytics) |
+| **ProcessLab Analytics** | *(Cézar Augusto Nascimento Dias)* | 🔴 **Alto (acima de R$ 200.000):** | [📘 Acessar Manual](./ProcessLab-Analytics) |
 | **SafraData** | *(Lucas Dantas Vasconcelos)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./SafraData) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
